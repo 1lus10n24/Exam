@@ -1,0 +1,639 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #000000;
+}
+
+.container {
+    padding: 0 43px;
+}
+
+/* welcome sekcija */
+.welcome {
+    background: url("../img/welcome_bg.png") center center / cover no-repeat;
+    min-height: 100vh;
+    padding: 240px 0 0 0;
+    position: relative;
+}
+
+.welcome h1 {
+    font-family: 'IM FELL English SC';
+    font-size: 80px;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+    color: #db0202;
+}
+
+.welcome p {
+    font-family: 'Cinzel Decorative';
+    font-size: 32px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 35px;
+}
+
+/* welcome button */
+.welocme_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 65px auto;
+    width: 260px;
+    height: 55px;
+    font-family: 'Cinzel Decorative';
+    font-weight: 700;
+    font-size: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #000000;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.welocme_btn:hover {
+    color: #db0202;
+    transform: scale(1.05);
+}
+
+.down {
+    display: block;
+    margin: 90px auto 0 auto;
+}
+
+/* welcome adaptācija dažādam ierīcēm */
+@media screen and (max-width: 760px) {
+    .welcome h1 {
+        font-size: 70px;
+    }
+
+    .welcome p {
+        font-size: 28px;
+    }
+
+    .down {
+        margin: 70px auto 0 auto;
+    }
+} 
+
+@media screen and (max-width: 620px) {
+    .welcome h1 {
+        font-size: 60px;
+    }
+
+    .welcome p {
+        font-size: 24px;
+    }
+
+}
+
+@media screen and (max-width: 540px) {
+    .welcome {
+        padding: 200px 0 0 0;
+    }
+
+    .welcome h1 {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .welcome {
+        padding: 150px 0 0 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .welcome p {
+        font-size: 20px;
+    }
+
+    .welocme_btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+/* sekcija ar žanriem */
+.genres {
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 23px;
+    margin: 43px;
+}
+
+.genres_title {
+    font-family: 'IM FELL English SC';
+    font-weight: 400;
+    font-size: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #db0202;
+    margin-bottom: 10px;
+}
+
+.genres img {
+    display: block;
+    width: 100%;
+}
+
+/* grid ar kartiņam */
+.genres_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 70px;
+    row-gap: 55px;
+    margin-top: 20px;
+}
+
+/* atsevišķas kartiņas stilizācija */
+#black_metal {
+    grid-row: 3/4;
+    grid-column: 1/3;
+}
+
+#black_metal img {
+    height: 505px;
+}
+
+#black_metal .overlay_black_text {
+    font-family: 'Cinzel Decorative';
+    font-size: 35px;
+    color: #FFFFFF;
+    text-align: center;
+    margin: 10px;
+}
+
+.genre_item {
+    position: relative;
+}
+
+/* teksta attēlošana virs attēliem */
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: 0.5s ease;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.overlay_title {
+    font-family: 'IM FELL English SC';
+    font-size: 60px;
+    color: #db0202;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.overlay_text {
+    font-family: 'Cinzel Decorative';
+    font-size: 23px;
+    color: #FFFFFF;
+    text-align: center;
+    margin: 10px;
+}
+
+.overlay_text li {
+    list-style-position: inside;
+}
+
+.list_item {
+    font-weight: bold;
+}
+
+.genre_item:hover .overlay {
+    opacity: 1;
+}
+
+/* genres adaptācija dažādam ierīcēm */
+@media screen and (max-width: 1480px) {
+    .overlay_text {
+        font-size: 20px;
+    }
+} 
+
+@media screen and (max-width: 1275px) {
+    .overlay_title {
+        font-size: 50px;
+    }
+
+    .overlay_text {
+        font-size: 17px;
+    }
+
+    #black_metal .overlay_black_text {
+        font-size: 27px;
+    }
+} 
+
+@media screen and (max-width: 1140px) {
+    .overlay_title {
+        font-size: 45px;
+    }
+
+    .overlay_text {
+        font-size: 15px;
+    }
+
+    #black_metal .overlay_black_text {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .genres {
+        padding: 15px;
+        margin: 30px 20px;
+    }
+
+    .genres_title {
+        font-size: 40px;
+    }
+
+    .genres_grid {
+        column-gap: 40px;
+        row-gap: 40px;
+    }
+
+    .overlay_title {
+        font-size: 42px;
+    }
+
+    #black_metal .overlay_black_text {
+        font-size: 22px;
+    }
+
+    #black_metal img {
+        height: 400px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .genres_grid {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+
+    #black_metal {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    #black_metal img {
+        height: auto;
+    }
+
+    #black_metal .overlay_black_text {
+        font-size: 20px;
+    }
+
+    .overlay_title {
+        font-size: 50px;
+    }
+
+    .overlay_text {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .genres {
+        margin: 20px 10px;
+    }
+
+    .overlay {
+        position: static;
+        opacity: 1;
+        background-color: transparent;
+        height: auto;
+    }
+
+    .overlay_text {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 620px) {
+    .genres {
+        padding: 10px;
+        margin: 20px 0;
+    }
+
+    .overlay_title {
+        font-size: 40px;
+    }
+
+    .overlay_text {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .genres_title {
+        font-size: 30px;
+    }
+
+    .overlay_title {
+        font-size: 25px;
+    }
+
+    .overlay_text {
+        font-size: 16px;
+    }
+
+    #black_metal .overlay_black_text {
+        font-size: 16px;
+    }
+}
+/* pop-up button block */
+.genres_popup {
+    display: flex;
+    justify-content: center;
+}
+
+/* modal window */
+.modal {
+    display: none;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 100%;
+    height: 100%;
+    top: 0;
+}
+
+.modal_content {
+    background-color: rgba(164, 164, 164, 0.9);
+    border-radius: 10px;
+    position: relative;
+    margin: 150px auto;
+    padding: 25px;
+    max-width: 1000px;
+    overflow-x: auto;
+}
+
+.modal_title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'IM FELL English SC';
+    font-weight: 400;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.modal_close {
+    cursor: pointer;
+    float: right;
+    color: #980000;
+}
+
+.modal_table {
+    border-collapse: collapse;
+    border: 1px solid black;
+    font-family: 'Cinzel Decorative';
+}
+
+.modal_table th {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.modal_table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.modal_table tr {
+    transition: 0.3s;
+}
+
+.modal_table tr:hover {
+    background-color: rgba(93, 93, 93, 0.9);
+}
+
+/* modal window adaptācija dažādam ierīcēm */
+@media screen and (max-width: 870px) {
+    .modal_content {
+        margin: 10px auto;
+        max-width: 700px;
+    }
+
+    .modal_title {
+        font-size: 20px;
+    }
+
+    .modal_table th {
+    padding: 7px;
+    }
+
+    .modal_table td {
+        padding: 7px;
+    }
+}
+
+@media screen and (max-width: 740px) {
+    .modal_content {
+        padding: 15px;
+    }
+
+    .modal_table td {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .modal_table tr {
+        font-size: 12px;
+        padding: 5px;
+    }
+}
+
+/* inspiration block */
+.inspiration {
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 23px 0;
+    margin: 43px 42px 75px 42px;
+}
+
+.inspiration_flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.inspiration_flex img {
+    width: 50%;
+}
+
+/* viss kas ir saistīts ar tekstu inspiration blokā */
+.inspiration_info h3 {
+    font-family: 'IM FELL English SC';
+    font-weight: 400;
+    font-size: 50px;
+    text-transform: uppercase;
+    color: #db0202;
+    margin-bottom: 10px;
+}
+
+.inspiration_info p {
+    font-family: 'Cinzel Decorative';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    color: #FFFFFF;
+}
+
+/* inspipation button */
+.inspiration_btn {
+    display: block;
+    margin: 50px 0;
+    width: 260px;
+    height: 55px;
+    font-family: 'Cinzel Decorative';
+    font-size: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #250000;
+    border: 1px solid #FFFFFF;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.inspiration_btn:hover {
+    color: #980000;
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 1250px) {
+    .inspiration_info h3 {
+        font-size: 40px;
+    }
+
+    .inspiration_info p {
+        font-size: 22px;
+    }
+} 
+
+@media screen and (max-width: 1000px) {
+    .inspiration {
+        margin: 30px 20px;
+    }
+
+    .inspiration_info h3 {
+        font-size: 33px;
+    }
+
+    .inspiration_info p {
+        font-size: 18px;
+    }
+
+    .inspiration_btn {
+        width: 240px;
+        height: 45px;
+        font-size: 18px;
+    }
+} 
+
+@media screen and (max-width: 850px) {
+    .inspiration {
+        margin: 20px 10px;
+    }
+
+    .inspiration_flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 0;
+    }
+
+    .inspiration_flex img {
+        width: 80%;
+    }
+
+    .inspiration_info h3 {
+        font-size: 33px;
+    }
+
+    .inspiration_info p {
+        font-size: 18px;
+    }
+
+    .inspiration_btn {
+        width: 240px;
+        height: 45px;
+        font-size: 18px;
+        margin: 50px auto;
+    }
+} 
+
+@media screen and (max-width: 480px) {
+    .inspiration {
+        margin: 20px 0;
+    }
+
+    .inspiration_info h3 {
+        font-size: 28px;
+    }
+
+    .inspiration_info p {
+        font-size: 15px;
+    }
+
+    .inspiration_btn {
+        width: 240px;
+        height: 45px;
+        font-size: 15px;
+        margin: 20px auto;
+    }
+
+    .inspiration_flex img {
+        width: 100%;
+    }
+}
+
+/* footer */
+footer.footer {
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 50px 0;
+    font-family: 'Cinzel Decorative';
+}
+
+.footer_contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_contact address {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+.footer_contact a {
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+
+/* footer adaptācija dažādam ierīcēm */
+@media screen and (max-width: 550px) {
+    .footer_contact {
+        flex-direction: column;
+        align-items: start;
+        gap: 30px;
+    }
+}

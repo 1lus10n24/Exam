@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <section class="welcome">
+            <div class="container">
+                <div class="welcome_text">
+                    <h1>Metal Music</h1>
+                    <p>A place to explore metal music and dive into its many genres, from raw underground to iconic sound.</p>
+                </div>
+                <a class="welocme_btn">
+                    Learn More
+                </a>
+                <img src="icons/Down_icon.svg" alt="down_arrow" class="down">
+            </div>
+        </section>
+        <section class="genres">
+            <div class="container">
+                <h3 class="genres_title">The Genres</h3>
+                <div class="genres_grid">
+                    <div class="genre_item">
+                        <img src="img/heavy_metal.png" alt="heavy_metal">
+                        <div class="overlay">
+                            <p class="overlay_title">Heavy Metal</p>
+                            <p class="overlay_text">The classic and foundational metal genre. It laid the groundwork for the sound and image of all metal music.</p>
+                            <ol class="overlay_text">
+                                <li><span class="list_item">Where it originated:</span> United Kingdom</li>
+                                <li><span class="list_item">When it emerged:</span> Late 1960s – early 1970s</li>
+                                <li><span class="list_item">Popular bands:</span> Black Sabbath, Judas Priest, Iron Maiden</li>
+                                <li><span class="list_item">Popular releases:</span> Paranoid, Painkiller, The Number of the Beast</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="genre_item">
+                        <img src="img/doom_metal.png" alt="doom_metal">
+                        <div class="overlay">
+                            <p class="overlay_title">Doom Metal</p>
+                            <p class="overlay_text">A slow and heavy subgenre focused on atmosphere and weight. Characterized by dark moods and crushing riffs.</p>
+                            <ol class="overlay_text">
+                                <li><span class="list_item">Where it originated:</span> United Kingdom / USA</li>
+                                <li><span class="list_item">When it emerged:</span> Early 1980s</li>
+                                <li><span class="list_item">Popular bands:</span> Candlemass, Saint Vitus, Electric Wizard</li>
+                                <li><span class="list_item">Popular releases:</span> Epicus Doomicus Metallicus, Born Too Late, Dopethrone</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="genre_item">
+                        <img src="img/trash_metal.png" alt="trash_metal">
+                        <div class="overlay">
+                            <p class="overlay_title">Trash Metal</p>
+                            <p class="overlay_text">A fast and aggressive style influenced by punk and hardcore. Known for speed, sharp riffs, and rebellious energy.</p>
+                            <ol class="overlay_text">
+                                <li><span class="list_item">Where it originated:</span> USA</li>
+                                <li><span class="list_item">When it emerged:</span> Early 1980s</li>
+                                <li><span class="list_item">Popular bands:</span> Metallica, Slayer, Megadeth, Anthrax</li>
+                                <li><span class="list_item">Popular releases:</span> Master of Puppets, Reign in Blood, Rust in Peace</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="genre_item">
+                        <img src="img/death_metal.png" alt="death_metal">
+                        <div class="overlay">
+                            <p class="overlay_title">Death Metal</p>
+                            <p class="overlay_text">An extreme and technically demanding metal subgenre. Defined by brutal vocals and complex, heavy instrumentation.</p>
+                            <ol class="overlay_text">
+                                <li><span class="list_item">Where it originated:</span> USA (Florida)</li>
+                                <li><span class="list_item">When it emerged:</span> Early 1980s</li>
+                                <li><span class="list_item">Popular bands:</span> Death, Morbid Angel, Cannibal Corpse</li>
+                                <li><span class="list_item">Popular releases:</span> Symbolic, Altars of Madness, Tomb of the Mutilated</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="genre_item" id="black_metal">
+                        <img src="img/black_metal.png" alt="black_metal">
+                        <div class="overlay">
+                            <p class="overlay_title">Black Metal</p>
+                            <p class="overlay_black_text">An atmospheric and ideologically driven metal genre. Focused on raw sound, darkness, and mood over polish.</p>
+                            <ol class="overlay_text">
+                                <li><span class="list_item">Where it originated:</span> Norway</li>
+                                <li><span class="list_item">When it emerged:</span> Early 1990s</li>
+                                <li><span class="list_item">Popular bands:</span> Mayhem, Burzum, Darkthrone, Emperor, Immortal</li>
+                                <li><span class="list_item">Popular releases:</span> De Mysteriis Dom Sathanas, Filosofem, A Blaze in the Northern Sky</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="genres_popup">
+            <div class="container">
+                <button class="inspiration_btn" id="popup">
+                    View All
+                </button>
+            </div>
+        </section>
+        <section class="inspiration">
+            <div class="container">
+                <div class="inspiration_flex">
+                    <div class="inspiration_info">
+                        <h3>Inspire yourself</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed quis elit non quam luctus porta. Quisque metus leo, congue quis orci non, varius feugiat arcu. Praesent tellus dui</p>
+                        <button class="inspiration_btn" onclick="window.location.assign('music.html')">
+                            Let’s go
+                        </button>
+                    </div>
+                    <img src="img/inspiration_guitar.png" alt="inspiration_guitar">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_contact">
+                <address>Raiņa bulvāris 19, Rīga, Latvia LV-1586</address>
+                <a href="tel:+12345678910">+12345678910</a>
+            </div>
+        </div>
+    </footer>
+    <div class="modal" id="modal_window">
+        <div class="modal_content">
+            <div class="modal_close" id="close">X</div>
+            <h3 class="modal_title">All Metal Genres</h3>
+            <table class="modal_table">
+                <thead>
+                    <tr>
+                        <th>Genre</th>
+                        <th>Origin</th>
+                        <th>Emergence</th>
+                        <th>Popular bands</th>
+                        <th>Popular releases</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Heavy Metal</td>
+                        <td>United Kingdom</td>
+                        <td>Late 1960s – early 1970s</td>
+                        <td>Black Sabbath, Judas Priest, Iron Maiden</td>
+                        <td>Paranoid, Painkiller, The Number of the Beast</td>
+                    </tr>
+                    <tr>
+                        <td>Doom Metal</td>
+                        <td>United Kingdom / USA</td>
+                        <td>Early 1980s</td>
+                        <td>Candlemass, Saint Vitus, Electric Wizard</td>
+                        <td>Epicus Doomicus Metallicus, Born Too Late, Dopethrone</td>
+                    </tr>
+                    <tr>
+                        <td>Trash Metal</td>
+                        <td>USA</td>
+                        <td>Early 1980s</td>
+                        <td>Metallica, Slayer, Megadeth, Anthrax</td>
+                        <td>Master of Puppets, Reign in Blood, Rust in Peace</td>
+                    </tr>
+                    <tr>
+                        <td>Death Metal</td>
+                        <td>USA (Florida)</td>
+                        <td>Early 1980s</td>
+                        <td>Death, Morbid Angel, Cannibal Corpse</td>
+                        <td>Symbolic, Altars of Madness, Tomb of the Mutilated</td>
+                    </tr>
+                    <tr>
+                        <td>Black Metal</td>
+                        <td>Norway</td>
+                        <td>Early 1990s</td>
+                        <td>Mayhem, Bathory, Darkthrone, Emperor, Immortal</td>
+                        <td>De Mysteriis Dom Sathanas, Filosofem, A Blaze in the Northern Sky</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="./js/script2.js"></script>
+</body>
+</html>

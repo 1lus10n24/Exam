@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/music.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Your Logo</a>  
+        <div class="search-bar">
+            <input type="text" placeholder="Search genres..." />
+            <button>Search</button>
+        </div>
+    </header>
+    <main>
+        <section class="form_section">
+            <div class="container">
+                <form action="https://www.w3schools.com/action_page.php" id="account-form">
+                    <div>
+                        <label for="fname">Your name:</label><br>
+                        <input type="text" id="fname" name="fname" placeholder="John">
+                        <div class="error" id="name_error"></div>
+                    </div>
+                    <div>
+                        <label for="age">Your age:</label><br>
+                        <input type="number" id="age" name="age" placeholder="21">
+                        <div class="error" id="age_error"></div>
+                    </div>
+                    <div>
+                        <label for="email">Your e-mail:</label><br>
+                        <input type="email" id="email" name="email" placeholder="name@example.com">
+                        <div class="error" id="email_error"></div>
+                    </div>
+                    <div>
+                        <label for="country">County:</label><br>
+                        <select id="country" name="country">
+                            <option value="">Select...</option>
+                            <option value="Latvia">Latvia</option>
+                            <option value="Poland">Poland</option>
+                            <option value="Germany">Germany</option>
+                            <option value="Finland">Finland</option>
+                            <option value="USA">USA</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <div class="error" id="country_error"></div>
+
+                        <button type="submit">Create account</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section class="offer">
+            <div class="container">
+                <div class="offer_text">
+                    <h3 class="title">Special offer for new users</h3>
+                    <div class="offer_description">
+                        True metal deserves full access and uncompromising sound.
+                        <br>
+                        That’s why we’re launching a Premium Membership deal exclusively for new users.
+                        <br>
+                        Create account now and get 1 month of Premium for <span class="offer_free">FREE</span> — unlock everything :
+                        <br>
+                        <br>  
+                    </div> 
+                    <ul class="benefits">
+                        <li>Ad-Free Listening</li>
+                        <li>Unlimited Access</li>
+                        <li>Exclusive Content</li>
+                        <li>Personalized Experience</li>
+                    </ul>
+                </div>
+                <div class="offer_timer">
+                    <h3 class="title">Until the end of the offer:</h3>
+                    <div class="timer">
+                        <div class="timer_block"><span id="days" class="timer_value">02</span><br>days</div>
+                        <div class="timer_block"><span id="hours" class="timer_value">12</span><br>hours</div>
+                        <div class="timer_block"><span id="minutes" class="timer_value">34</span><br>minutes</div>
+                        <div class="timer_block"><span id="seconds" class="timer_value">23</span><br>seconds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_contact">
+                <address>Raiņa bulvāris 19, Rīga, Latvia LV-1586</address>
+                <a href="tel:+12345678910">+12345678910</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>

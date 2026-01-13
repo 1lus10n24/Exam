@@ -1,0 +1,450 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #000000;
+}
+
+.container {
+    padding: 0 43px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 10px 20px;
+}
+
+.logo {
+    font-family: 'IM FELL English SC';
+    font-size: 35px;
+    line-height: 65px;
+    text-transform: uppercase;
+    color: #db0202;
+    text-decoration: none;
+}
+
+.search-bar {
+    display: flex;
+    flex-direction: row;
+}
+
+.search-bar input {
+    width: 400px;
+    padding: 10px 10px;
+    border-radius: 20px 0 0 20px;
+    border: 1px solid rgb(29, 29, 29, 15%);
+    background-color: rgba(32, 32, 32, 0.9);
+    font-family: 'Cinzel Decorative';
+    color: white;
+    outline: none; 
+}
+
+.search-bar input::placeholder {
+    font-family: 'Cinzel Decorative';
+}
+
+.search-bar button {
+    width: 75px;
+    border-radius: 0 20px 20px 0;
+    padding: 10px 10px;
+    border: 1px solid rgb(47, 47, 47);
+    background-color: rgb(47, 47, 47);
+    font-family: 'Cinzel Decorative';
+    color: white; 
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: rgba(93, 93, 93, 0.15);
+}
+
+/* header adaptācija dažādam ierīcēm */
+@media screen and (max-width: 768px) {
+    .search-bar input {
+        width: 250px;
+    }
+}
+
+@media screen and (max-width: 610px) {
+    .logo {
+        font-size: 25px;
+    }
+
+    .search-bar input {
+        width: 200px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 490px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
+
+.form_section {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 40px 0;
+    margin: 43px 42px 43px 42px;
+}
+
+#account-form {
+    background-color: rgba(15, 15, 15, 0.9);
+    font-family: 'Cinzel Decorative';
+    border-radius: 15px;
+    width: 500px;
+    padding: 40px 50px;
+    box-shadow: 0 0 30px #d501014e;
+}
+
+#account-form label {
+    color: white;
+    font-size: 15px;
+}
+
+#account-form div {
+    margin-bottom: 30px;
+}
+
+#account-form input {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgba(15, 15, 15);
+    border: 1px solid rgb(62, 62, 62);
+    color: white;
+    outline: none;
+    border-radius: 10px;
+    font-family: 'Cinzel Decorative';
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#account-form input:focus {
+    box-shadow: 0 0 30px #d501014e;
+    border-color: #a80000;
+    border-radius: 0;
+}
+
+#account-form select {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgba(15, 15, 15);
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    font-family: 'Cinzel Decorative';
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#account-form select:focus {
+    box-shadow: 0 0 30px #d501014e;
+    border-color: #a80000;
+    border-radius: 0;
+}
+
+.error {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #ff0000;
+    text-align: center;
+}
+
+#account-form button {
+    text-align: center;
+    padding: 10px 20px;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 20px;
+    background-color: #a80000;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 15px;
+    font-family: 'Cinzel Decorative';
+    transition: 0.3s;
+    color: white;
+    cursor: pointer;
+}
+
+#account-form button:hover {
+    background-color: #530000;
+    box-shadow: 0 0 30px #d501014e;
+}
+
+/* form adaptācija dažādam ierīcēm */
+@media screen and (max-width: 650px) {
+    #account-form {
+        width: 400px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .form_section {
+        margin: 43px 22px 43px 22px; 
+    }
+    
+    #account-form {
+        width: 300px;
+        padding: 30px 40px;
+    }
+
+    #account-form label {
+        font-size: 13px;
+    }
+
+    #account-form div {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .form_section {
+        margin: 23px 0  ; 
+    }
+
+    #account-form {
+        width: 260px;
+        padding: 20px 30px;
+    }
+
+    #account-form div {
+        margin-bottom: 25px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+}
+
+
+.offer {
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 40px 0;
+    margin: 43px 42px 43px 42px;
+}
+
+.offer .container {
+    display: flex;  
+    justify-content: space-between;
+}
+
+.title {
+    font-family: 'IM FELL English SC';
+    font-size: 25px;
+    text-transform: uppercase;
+    color: #db0202;
+    margin-bottom: 15px;
+}
+
+.offer_text {
+    font-family: 'Cinzel Decorative';
+    color: white;
+    font-size: 15px;
+}
+
+.offer_free {
+    color: #db0202;
+    font-size: 20px;
+}
+
+.benefits {
+    width: 40%;
+    list-style-position: inside;
+}
+
+.benefits li {
+    transition: 0.3s;
+}
+
+.benefits li:hover {
+    color: #db0202;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.offer_timer {
+    font-family: 'Cinzel Decorative';
+    color: white;
+    font-size: 11px;
+}
+
+.timer {
+    display: flex; 
+    justify-content: space-between;
+}
+
+.timer_block {
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgba(43, 43, 43, 0.9);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.timer_value {
+    font-size: 40px;
+}
+
+/* offer adaptācija dažādam ierīcēm */
+@media screen and (max-width: 1170px) {
+    .offer_text {
+        width: 50%;
+    }
+
+    .benefits {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 1010px) {
+    .title {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .offer_text {
+        width: 100%;
+    }
+
+    .offer .container {
+        flex-direction: column;
+        gap: 40px;  
+    }
+
+    .timer {
+        display: flex; 
+        justify-content: space-evenly;
+    }
+
+    .benefits {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .offer .container {
+        align-items: center;
+    }
+
+    .offer_text {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .benefits {
+        width: 100%;
+        list-style: none;
+    }
+
+    .benefits li {
+        margin-bottom: 5px;
+    }
+
+    .offer_timer {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .title {
+        font-size: 20px;
+    }
+
+    .offer {
+        padding: 20px 0;
+        margin: 43px 22px 43px 22px
+    }
+
+    .offer_text {
+        font-size: 13px;
+    }
+
+    .timer {
+        gap: 10px;
+    }
+
+    .offer_timer {
+        font-size: 10px;
+    }
+
+    .timer_block {
+        padding: 15px;
+        margin-top: 5px;
+    }
+    
+    .timer_value {
+        font-size: 35px;
+    }
+
+    .offer .container {
+        gap: 20px;  
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .offer {
+        margin: 23px 0;
+    }
+
+    .timer {
+        flex-direction: column;
+        align-items:center;
+    }
+
+    .timer_block {
+        width: 100%;
+    }
+
+    .timer_value {
+        font-size: 30px;
+    }
+}
+
+footer.footer {
+    background-color: rgb(29, 29, 29, 15%);
+    padding: 30px 0;
+    font-family: 'Cinzel Decorative';
+}
+
+.footer_contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_contact address {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    color: #FFFFFF;
+}
+
+.footer_contact a {
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 17px;
+    color: #FFFFFF;
+}
+
+/* footer adaptācija dažādam ierīcēm */
+@media screen and (max-width: 550px) {
+    .footer_contact {
+        flex-direction: column;
+        align-items: start;
+        gap: 30px;
+    }
+}
